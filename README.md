@@ -9,6 +9,7 @@ surveillée par Prometheus (avec des tableaux de bord Grafana), et ses logs sont
 
 ![Architecture](docs/architecture.png)
 
+
 ## Sommaire
 
 1. [Contenu du dossier](#1-contenu-du-dossier)
