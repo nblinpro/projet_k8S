@@ -749,3 +749,7 @@ testent leur API HTTP, pour que `kubectl wait` attende qu'ils soient vraiment pr
 Seul SQL Server a un disque persistant (`02-storage.yml`, 2Gi) : ses bases doivent survivre au redémarrage du pod.
 web et les API sont sans état (leurs données sont dans SQL ou Redis), ce qui permet de les multiplier et de les scaler.
 Elasticsearch et Prometheus ont chacun leur propre disque.
+
+### Notes
+
+Prometheus/Kibana : admin / observabilite
