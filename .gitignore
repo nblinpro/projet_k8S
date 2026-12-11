@@ -1,0 +1,17 @@
+# Certificats générés : contiennent les clés privées (README, étape 4.6)
+certs/
+
+# Clé privée age (déchiffrement SOPS) : jamais dans Git
+**/keys.txt
+
+# Charts officiels téléchargés par "helm dependency build"
+helm/observabilite/charts/
+
+# Divers
+password.txt
+.env
+*.log
+*.tar
+*.zip
+node_modules/
+__pycache__/
